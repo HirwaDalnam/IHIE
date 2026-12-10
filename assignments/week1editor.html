@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code Editor | Hirwa Dadi Dalnam</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="../index.html">Hirwa Dadi Dalnam</a>
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About</a>
+      <a href="week1git.html">Git & GitHub</a>
+      <a href="week1editor.html">Code Editor</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Week 01: Code Editor Setup</h1>
+
+    <h2>1. The Assignment</h2>
+    <p>Install a code editor, open the local repository folder, configure a live preview extension, use the integrated terminal, and perform a commit using the graphical Source Control panel.</p>
+
+    <h2>2. What I Did</h2>
+    <ol>
+      <li><strong>Installed Visual Studio Code:</strong> Downloaded and installed VS Code because of its built-in Git integration, integrated terminal, and lightweight extension ecosystem.</li>
+      <li><strong>Installed Extensions:</strong>
+        <ul>
+          <li><strong>Live Server (Ritwick Dey):</strong> Launches a local development server with automatic browser reload whenever HTML or CSS files are saved.</li>
+          <li><strong>Prettier:</strong> Keeps HTML indentation and formatting clean and readable.</li>
+        </ul>
+      </li>
+      <li><strong>Opened Workspace & Integrated Terminal:</strong> Opened the <code>yourusername.github.io</code> folder in VS Code and pressed <code>Ctrl + `</code> to open the built-in Git Bash terminal for running Git commands.</li>
+      <li><strong>Committed via Source Control Panel:</strong> Edited <code>about.html</code>, opened the Source Control tab (<code>Ctrl + Shift + G</code>), staged the file by clicking the <code>+</code> icon, typed a commit message, and clicked <strong>Commit</strong> followed by <strong>Sync Changes</strong>.
+        <figure>
+          <img src="../images/screen2.png" alt="VS Code workspace with HTML file, Live Server, and Source Control panel open">
+          <figcaption>VS Code workspace showing the site files, Source Control panel, and integrated terminal.</figcaption>
+        </figure>
+      </li>
+    </ol>
+
+    <h2>3. Problems and How I Solved Them</h2>
+    <p><strong>Problem:</strong> VS Code's integrated terminal defaulted to Windows PowerShell instead of Git Bash, causing Linux-style commands to behave differently.</p>
+    <p><strong>Solution:</strong> Opened the Command Palette (<code>Ctrl + Shift + P</code>), ran <em>Terminal: Select Default Profile</em>, and set <strong>Git Bash</strong> as the default shell.</p>
+
+    <h2>4. What I Learned</h2>
+    <p>Combining Live Server with VS Code's visual Source Control panel speeds up web development by providing immediate visual feedback on layout changes and a clear diff view before committing code.</p>
+
+    <h2>5. Files and References</h2>
+    <ul>
+      <li><strong>Software:</strong> <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">Visual Studio Code</a></li>
+      <li><strong>Tutorial Reference:</strong> <em>Principles & Practices Tutorials — HTML+CSS</em>.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2026 Hirwa Dadi Dalnam</p>
+  </footer>
+</body>
+</html>
